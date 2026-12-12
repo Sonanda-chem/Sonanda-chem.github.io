@@ -1,0 +1,331 @@
+{
+  "_note": "サイトの中身はこのファイルで管理。plans の文章はNoteマガジンの説明文（2026-12-11版）と同じ。tbd: true は未確定（マガジンは非公開中）。picks はおすすめ記事の候補で、いまは画面に出していない。",
+  "plans": [
+    {
+      "id": "academia",
+      "short": "アカデミア",
+      "magazine": "そーなんだ化学アカデミア",
+      "color": "#15489C",
+      "url": "https://note.com/so_nandachem/m/m656fb78e5bfa",
+      "target": "高校生・高専生から、就職活動中の大学生・大学院生まで（文系・理系どちらも）",
+      "target_short": "高校生〜大学院生",
+      "catch": [
+        "授業では教わらない、",
+        "化学のビジネスの世界。"
+      ],
+      "axis": "学校の授業では教わらない、「社会」と「ビジネス」としての化学の世界を、動画とマガジンで発信します。",
+      "learn": [
+        "化学業界にどんな会社があり、どんな仕事があるのか",
+        "化学業界で働くメリットとデメリット",
+        "化学業界のダイナミクスと、世界とつながる面白さ",
+        "身の回りのモノの裏にある化学と、それを動かす産業のしくみ"
+      ],
+      "reader": "知的好奇心の高い学生",
+      "updates": [
+        {
+          "name": "業界マップ",
+          "desc": "化学業界の全体像を見渡す"
+        },
+        {
+          "name": "会社・仕事紹介",
+          "desc": "会社と仕事を知る"
+        },
+        {
+          "name": "ニュース解説",
+          "desc": "ニュースをやさしく読み解く"
+        },
+        {
+          "name": "そーなんだ！コラム",
+          "desc": "身の回りのモノから化学をひもとく"
+        }
+      ],
+      "picks": [
+        {
+          "title": "あなたの街の化学産業｜都道府県ランキングと、そこにいる会社",
+          "url": "https://note.com/so_nandachem/n/n62f05eb7915c"
+        },
+        {
+          "title": "化学企業はホワイト？働きやすい？｜4指標で見る主要24社カオスマップ2026年版",
+          "url": "https://note.com/so_nandachem/n/n9f86c2407074"
+        },
+        {
+          "title": "化学企業カオスマップ【VS平均年収】",
+          "url": "https://note.com/so_nandachem/n/n018fc364fe8f"
+        },
+        {
+          "title": "世界の化学企業、30年でどう変わった？",
+          "url": "https://note.com/so_nandachem/n/nb554e9b1745e"
+        },
+        {
+          "title": "誰でも分かる「重要鉱物」",
+          "url": "https://note.com/so_nandachem/n/n9349ec6e719a"
+        },
+        {
+          "title": "ショート動画（Instagram @so_nandachem_film）",
+          "url": "https://www.instagram.com/so_nandachem_film/",
+          "kind": "video"
+        }
+      ],
+      "tbd": true,
+      "image": "assets/img/academia.jpg",
+      "thumb": "assets/img/thumb-academia.jpg",
+      "spine": "高校生〜大学院生",
+      "channels": [
+        "YouTube",
+        "Instagram"
+      ]
+    },
+    {
+      "id": "rookies",
+      "short": "ルーキーズ",
+      "magazine": "そーなんだ化学 ルーキーズ",
+      "color": "#0B6E6A",
+      "url": "https://note.com/so_nandachem/m/m227b9791037b",
+      "target": "化学業界に入社した方から、20代後半まで",
+      "target_short": "入社〜20代後半",
+      "catch": [
+        "化学業界のビジネスを知り、",
+        "一目置かれる存在へ。"
+      ],
+      "axis": "配属された仕事の、その先にあるもの。化学業界で働くための「基礎体力」を、動画とマガジンで発信します。",
+      "learn": [
+        "化学業界の構造的な理解",
+        "業界独特の商習慣と用語の解説",
+        "市況や決算など、数字の読み方",
+        "ニュースの裏にある、現場のリアル"
+      ],
+      "reader": "若手のうちから化学業界のビジネスを知り、職場で一目置かれる存在になりたい方",
+      "updates": [
+        {
+          "name": "基礎解説",
+          "desc": "素材や業界用語をかみくだく"
+        },
+        {
+          "name": "ニュース解説",
+          "desc": "ニュースの背景を読み解く"
+        },
+        {
+          "name": "数字の読み方",
+          "desc": "市況や決算を一緒に読む"
+        },
+        {
+          "name": "仕事観コラム",
+          "desc": "筆者から見た化学業界の"
+        }
+      ],
+      "picks": [
+        {
+          "title": "コラム｜化学業界の値上げ—商習慣と独特な文化を紐解く",
+          "url": "https://note.com/so_nandachem/n/n11cc94f33ea7"
+        },
+        {
+          "title": "ナフサが減ると、なぜ苛性ソーダも消えるのか",
+          "url": "https://note.com/so_nandachem/n/n6d24f3f43f21"
+        },
+        {
+          "title": "塗料・シンナーは何からできている？",
+          "url": "https://note.com/so_nandachem/n/nca39a0b230ab"
+        },
+        {
+          "title": "コラム｜ナフサ減産がもたらした、ある商談の顛末",
+          "url": "https://note.com/so_nandachem/n/nbc9fbc4d99ce"
+        },
+        {
+          "title": "実話談｜コンテナ開けたら、鉄の塊でした",
+          "url": "https://note.com/so_nandachem/n/n8fa09c0c2e74"
+        },
+        {
+          "title": "信越化学決算速報｜見るべきKPIの話",
+          "url": "https://note.com/so_nandachem/n/n9afa2aff9f70"
+        }
+      ],
+      "tbd": true,
+      "image": "assets/img/port.jpg",
+      "thumb": "assets/img/thumb-rookies.jpg",
+      "spine": "入社〜20代",
+      "channels": [
+        "YouTube",
+        "Instagram"
+      ]
+    },
+    {
+      "id": "leaders",
+      "short": "リーダーズ",
+      "magazine": "そーなんだ化学 リーダーズ",
+      "color": "#7A1E35",
+      "url": "https://note.com/so_nandachem/m/mfa8c1f782908",
+      "target": "30代から40代、チームや事業を任される立場の方",
+      "target_short": "30〜40代",
+      "catch": [
+        "いま起きていることを読み解き、",
+        "次の一手へ。"
+      ],
+      "axis": "担当の外に目を向け、化学業界でいま起きていることを、構造から読み解くマガジンです。",
+      "learn": [
+        "業界で起きている外部環境の変化と、その背景",
+        "決算と設備投資から見える、各社の戦略",
+        "資源と地政学の最新動向",
+        "需要先の市場と、化学産業がこれから向かう先"
+      ],
+      "reader": "いま起きていることを読み解き、次の一手を考えたい方",
+      "updates": [
+        {
+          "name": "ニュース解説",
+          "desc": "ニュースの背景を構造から読む"
+        },
+        {
+          "name": "定点観測",
+          "desc": "業界の動きを追い続ける"
+        },
+        {
+          "name": "比較分析",
+          "desc": "各社の決算や設備投資を並べて読む"
+        },
+        {
+          "name": "企業分析",
+          "desc": "一社を深く掘り下げる"
+        }
+      ],
+      "picks": [
+        {
+          "title": "ホルムズ海峡封鎖｜化学メーカー・石油化学への影響まとめ",
+          "url": "https://note.com/so_nandachem/n/nf5cb5bdafa96"
+        },
+        {
+          "title": "石化再編｜エチレン設備が次々停止──全体像と今後の行方",
+          "url": "https://note.com/so_nandachem/n/n48d0edae2a22"
+        },
+        {
+          "title": "2025年度通期決算｜化学企業19社一挙に比較",
+          "url": "https://note.com/so_nandachem/n/n8c5310687abb"
+        },
+        {
+          "title": "タングステンに見る「効くのに握られている」資源",
+          "url": "https://note.com/so_nandachem/n/n9710286f7040"
+        },
+        {
+          "title": "世界の研究開発費から読み解く、日本の化学・素材産業",
+          "url": "https://note.com/so_nandachem/n/n0369ab90e615"
+        },
+        {
+          "title": "化学素材ダッシュボード（月次更新）",
+          "url": "https://note.com/so_nandachem/n/n5d3980aa41d3",
+          "note": "最新回に差し替える"
+        }
+      ],
+      "tbd": true,
+      "image": "assets/img/plant.jpg",
+      "thumb": "assets/img/thumb-leaders.jpg",
+      "spine": "30〜40代"
+    },
+    {
+      "id": "executive",
+      "short": "エグゼクティブ",
+      "magazine": "そーなんだ化学 エグゼクティブ",
+      "color": "#0A1530",
+      "line": "#C9A45C",
+      "url": "https://note.com/so_nandachem/m/m09b13eec783c",
+      "target": "40代から50代の管理職・マネジメント層",
+      "target_short": "40〜50代・管理職",
+      "catch": [
+        "日本の化学産業を強くする、",
+        "視点と思考を。"
+      ],
+      "axis": "経営の目線で、日本の化学産業の大きな構造を見ていくマガジンです。",
+      "learn": [
+        "M&A・事業再編の解説による、業界動向の先読み",
+        "経営トップの方針や企業戦略の解説",
+        "日本と世界の業界地図の変化",
+        "政策と経営、人材・組織のあり方"
+      ],
+      "reader": "日本の化学産業を強くするための、視点と思考を持ちたい方",
+      "updates": [
+        {
+          "name": "再編・M&A解説",
+          "desc": "再編やM&Aの狙いを読み解く"
+        },
+        {
+          "name": "トップの言葉",
+          "desc": "経営トップの発言を読む"
+        },
+        {
+          "name": "経営比較",
+          "desc": "各社の経営を数字で比べる"
+        },
+        {
+          "name": "現場の声",
+          "desc": "現場の若手・中堅の目線を届ける"
+        }
+      ],
+      "picks": [
+        {
+          "title": "速報解説｜三井化学がJSRを1.84兆円で買収",
+          "url": "https://note.com/so_nandachem/n/n102bab0b9e8f"
+        },
+        {
+          "title": "化学業界 M&Aと事業売却｜2025年の事例を一挙に並べて見えたこと",
+          "url": "https://note.com/so_nandachem/n/n1a77abba646d"
+        },
+        {
+          "title": "SBSHD、三菱ケミカル物流を買収｜なぜ化学メーカーは物流子会社を手放すのか",
+          "url": "https://note.com/so_nandachem/n/n017091877618"
+        },
+        {
+          "title": "化学大手5社トップが語る生存戦略",
+          "url": "https://note.com/so_nandachem/n/ne74177a749b0"
+        },
+        {
+          "title": "化学品の老朽設備を国有化？｜経産省の検討報道を読み解く",
+          "url": "https://note.com/so_nandachem/n/n2312fee732ac"
+        },
+        {
+          "title": "コラム｜技術流出と引き抜きのあいだ",
+          "url": "https://note.com/so_nandachem/n/nd94c2dea2c66"
+        }
+      ],
+      "tbd": true,
+      "image": "assets/img/exec.jpg",
+      "thumb": "assets/img/thumb-executive.jpg",
+      "spine": "40〜50代"
+    }
+  ],
+  "media": [
+    {
+      "name": "Note",
+      "handle": "so_nandachem",
+      "desc": "解説記事とプラン別マガジン。有料メンバーシップもこちら",
+      "url": "https://note.com/so_nandachem"
+    },
+    {
+      "name": "X",
+      "handle": "@bouekidoctor",
+      "desc": "ニュースの速報と短い解説",
+      "url": "https://x.com/bouekidoctor"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@so_nandachem_film",
+      "desc": "そーなんだ化学film。ショート動画",
+      "url": "https://www.instagram.com/so_nandachem_film/"
+    },
+    {
+      "name": "YouTube",
+      "handle": "@so_nandachem_film",
+      "desc": "そーなんだ化学film。ショート動画",
+      "url": "https://www.youtube.com/@so_nandachem_film"
+    },
+    {
+      "name": "LIB Note",
+      "handle": "by そーなんだ化学",
+      "desc": "電池・LIBに特化した別枠メディア",
+      "url": "https://note.com/so_nandachem",
+      "tbd": true
+    }
+  ],
+  "contact": {
+    "text": "登壇・勉強会・社内研修・法人のご相談を承っています。",
+    "label": "X のDMで相談する",
+    "url": "https://x.com/bouekidoctor",
+    "tbd": true
+  }
+}

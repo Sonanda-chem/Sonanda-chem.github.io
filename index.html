@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>そーなんだ化学｜化学業界を、ビジネスの目線で。</title>
+<meta name="description" content="学生から経営者まで。総合商社で化学品ビジネスに携わってきた視点から、化学産業の「そーなんだ」を4冊のマガジンで届けます。">
+<meta name="theme-color" content="#111c31">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="そーなんだ化学">
+<meta property="og:title" content="そーなんだ化学｜化学業界を、ビジネスの目線で。">
+<meta property="og:description" content="学生から経営者まで。立場に合わせた4冊のマガジンで、化学業界の「そーなんだ」を。">
+<meta property="og:image" content="assets/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/hero-shelf.jpg">
+<link rel="preload" as="image" href="assets/hero-title.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="plant" viewBox="0 0 480 180">
+    <rect x="0" y="176" width="480" height="4"/>
+    <rect x="36" y="44" width="16" height="132"/><rect x="34" y="40" width="20" height="6" rx="3"/>
+    <rect x="60" y="78" width="12" height="98"/><rect x="58" y="74" width="16" height="6" rx="3"/>
+    <rect x="94" y="8" width="5" height="168"/>
+    <rect x="18" y="128" width="200" height="3"/><rect x="18" y="146" width="200" height="3"/>
+    <circle cx="146" cy="134" r="26"/><rect x="128" y="150" width="4" height="26"/><rect x="160" y="150" width="4" height="26"/>
+    <circle cx="204" cy="140" r="20"/><rect x="190" y="152" width="4" height="24"/><rect x="214" y="152" width="4" height="24"/>
+    <rect x="240" y="116" width="74" height="60"/><ellipse cx="277" cy="116" rx="37" ry="6"/>
+    <rect x="326" y="128" width="48" height="48"/><ellipse cx="350" cy="128" rx="24" ry="5"/>
+    <rect x="392" y="36" width="14" height="140"/><rect x="390" y="32" width="18" height="6" rx="3"/>
+    <rect x="414" y="66" width="18" height="110"/><rect x="412" y="62" width="22" height="6" rx="3"/>
+    <rect x="452" y="0" width="4" height="176"/>
+    <rect x="300" y="100" width="150" height="3"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <a href="#top" class="logo" aria-label="そーなんだ化学 トップへ"><img src="assets/logo-dark.png" width="820" height="190" alt="そーなんだ化学"></a>
+  <nav class="nav" aria-label="サイト内">
+    <a href="#about">そーなんだ化学とは</a>
+    <a href="#magazines">マガジン</a>
+    <a href="#contact">ご相談</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="photo-wrap">
+      <div class="photo" id="photo">
+        <img src="assets/hero-shelf.jpg" alt="朝日の差す濃紺の壁の書斎。木の本棚の中段に、青・緑・赤・紺の4冊の本と、フラスコ、そーなんだ化学のロゴの額が並んでいる。" width="1672" height="941">
+        <div class="sunlight" aria-hidden="true"></div>
+        <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+        <div id="spines"></div>
+        <button type="button" class="flask-spot" id="flask" aria-label="フラスコをつつく"></button>
+      </div>
+    </div>
+
+    <div class="hero-copy">
+      <p class="kicker">化学は、身近で世界規模。</p>
+      <h1 class="h-title"><img src="assets/hero-title.png" width="957" height="270" alt="学校でも、会社でも教わらない。化学のビジネスの話。"></h1>
+      <p class="hero-sub"><span>学生から、管理職・経営層まで。</span><span>化学産業に関わるすべての人へ。</span><br><span>立場ごとに読む、4冊のマガジン。</span></p>
+      <p class="hero-note">棚の本を選ぶと、手に取って開けます。</p>
+    </div>
+
+    <div class="tip" id="tip" aria-hidden="true"><b></b><span></span></div>
+
+    <div class="view-toggle" role="group" aria-label="見え方">
+      <button type="button" data-view="shelf" aria-pressed="true">本棚</button>
+      <button type="button" data-view="list" aria-pressed="false">一覧</button>
+    </div>
+    <div class="list-panel" id="list-panel" hidden>
+      <ul class="quick" id="quick"></ul>
+    </div>
+
+    <!-- 本を開く舞台 -->
+    <div class="stage" id="stage" hidden>
+      <div class="book" id="book">
+        <div class="b-back"></div>
+        <div class="b-page b-right" id="page-right"></div>
+        <div class="b-spine" id="b-spine"><span></span></div>
+        <div class="b-cover" id="b-cover">
+          <div class="b-out" id="cover-out"></div>
+          <div class="b-page b-left" id="page-left"></div>
+        </div>
+      </div>
+      <div class="reader" id="reader">
+        <p class="r-info" id="r-info"></p>
+        <a class="r-go" id="r-link" href="#" target="_blank" rel="noopener">Noteでマガジンを読む<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        <button type="button" class="r-close" id="r-close">棚に戻す<kbd>Esc</kbd></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec intro" id="about">
+    <div class="col" data-reveal>
+      <p class="label">そーなんだ化学とは</p>
+      <h2 class="big"><span>学生から経営者まで。</span><br><span>化学業界を、</span><br><span>ビジネスの目線で。</span></h2>
+    </div>
+    <div class="col text" data-reveal>
+      <p>化学産業の壮大さや面白さ、独特の仕組みは、学校の授業でも、会社の研修でも、なかなか教わりません。</p>
+      <p>そーなんだ化学は、総合商社で化学品ビジネスに携わってきた視点から、学ぶ段階から経営の段階まで、それぞれの立場で「化学業界ってこうなってるんだ」を届けます。</p>
+      <p>Noteのマガジンを、立場ごとに4冊に分けました。ルーキーズ・リーダーズ・エグゼクティブの有料記事は、Noteのメンバーシップですべて読めます。</p>
+    </div>
+  </section>
+
+  <figure class="band" data-reveal aria-hidden="true"><img src="assets/img/about.jpg" alt="" loading="lazy" data-parallax="0.18"></figure>
+
+  <section class="sec mags" id="magazines">
+    <p class="label">マガジン</p>
+    <div id="mag-list"></div>
+  </section>
+
+  <section class="sec two writer">
+    <figure class="ph w-ph" data-reveal><img src="assets/img/writer.jpg" alt="" loading="lazy" data-parallax="0.12"></figure>
+    <div data-reveal>
+      <p class="label">書いている人</p>
+      <p class="text w-text">総合商社で化学品ビジネスに10年以上。石油化学品のトレーディング、海外駐在、先端材料、化学メーカーのM&amp;Aや事業会社経営に関わる仕事を経験してきました。</p>
+    </div>
+  </section>
+
+  <section class="sec media-sec">
+    <p class="label" data-reveal>メディア</p>
+    <figure class="media-map" data-reveal><a href="assets/img/media-map.jpg" target="_blank" rel="noopener" aria-label="図を大きく見る"><img src="assets/img/media-map.jpg" width="1672" height="941" loading="lazy" alt="そーなんだ化学の発信。Xで速報と短い解説。動画（InstagramとYouTube）は、ショート動画でシンプルにわかりやすく、アカデミアとルーキーズは動画中心。Note（記事）は、解説記事で背景までじっくり読み解き、リーダーズとエグゼクティブは記事中心。"></a></figure>
+    <div class="media-links" data-reveal>
+    <ul class="media" id="media-list"></ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="c-bg" aria-hidden="true"><img src="assets/img/contact.jpg" alt="" loading="lazy" data-parallax="0.2"></div>
+    <div class="c-in" data-reveal>
+    <p class="label">登壇・法人のご相談</p>
+    <p class="c-big">化学は、身近で世界規模。</p>
+    <div class="text">
+      <p id="contact-text"></p>
+      <a class="line-link" id="contact-btn" href="#" target="_blank" rel="noopener"></a>
+    </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© そーなんだ化学</span>
+  <span>化学は身近で世界規模</span>
+</footer>
+
+<script src="main.js"></script>
+<script src="shelf.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
