@@ -7,7 +7,7 @@
       "magazine": "そーなんだ化学アカデミア",
       "color": "#15489C",
       "url": "https://note.com/so_nandachem/m/m656fb78e5bfa",
-      "target": "高校生・高専生から、就職活動中の大学生・大学院生まで（文系・理系どちらも）",
+      "target": "高校生・高専生・大学生・大学院生（文系・理系どちらも）",
       "target_short": "高校生〜大学院生",
       "catch": [
         "授業では教わらない、",
@@ -81,8 +81,8 @@
       "magazine": "そーなんだ化学 ルーキーズ",
       "color": "#0B6E6A",
       "url": "https://note.com/so_nandachem/m/m227b9791037b",
-      "target": "化学業界に入社した方から、20代後半まで",
-      "target_short": "入社〜20代後半",
+      "target": "新入社員から主任まで（役職は目安です）",
+      "target_short": "新入社員〜主任",
       "catch": [
         "化学業界のビジネスを知り、",
         "一目置かれる存在へ。"
@@ -142,7 +142,7 @@
       "tbd": true,
       "image": "assets/img/port.jpg",
       "thumb": "assets/img/thumb-rookies.jpg",
-      "spine": "入社〜20代",
+      "spine": "新入社員〜主任",
       "channels": [
         "YouTube",
         "Instagram"
@@ -154,8 +154,8 @@
       "magazine": "そーなんだ化学 リーダーズ",
       "color": "#7A1E35",
       "url": "https://note.com/so_nandachem/m/mfa8c1f782908",
-      "target": "30代から40代、チームや事業を任される立場の方",
-      "target_short": "30〜40代",
+      "target": "係長から課長まで（役職は目安です）",
+      "target_short": "係長〜課長",
       "catch": [
         "いま起きていることを読み解き、",
         "次の一手へ。"
@@ -216,7 +216,7 @@
       "tbd": true,
       "image": "assets/img/plant.jpg",
       "thumb": "assets/img/thumb-leaders.jpg",
-      "spine": "30〜40代"
+      "spine": "係長〜課長"
     },
     {
       "id": "executive",
@@ -225,8 +225,8 @@
       "color": "#0A1530",
       "line": "#C9A45C",
       "url": "https://note.com/so_nandachem/m/m09b13eec783c",
-      "target": "40代から50代の管理職・マネジメント層",
-      "target_short": "40〜50代・管理職",
+      "target": "部長から役員まで（役職は目安です）",
+      "target_short": "部長〜役員",
       "catch": [
         "日本の化学産業を強くする、",
         "視点と思考を。"
@@ -286,7 +286,7 @@
       "tbd": true,
       "image": "assets/img/exec.jpg",
       "thumb": "assets/img/thumb-executive.jpg",
-      "spine": "40〜50代"
+      "spine": "部長〜役員"
     }
   ],
   "media": [
